@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#fff"/>
+  <g transform="translate(46 8) scale(.82)">
+  <g fill="#0A3543">
+    <rect x="150" y="118" width="232" height="32" rx="16"/>
+    <rect x="246" y="134" width="16" height="230"/>
+    <path d="M58 164h204v200H90a32 32 0 0 1-32-32z"/>
+    <rect x="88" y="194" width="140" height="82" rx="14" fill="#fff"/>
+    <rect x="98" y="204" width="120" height="62" rx="8"/>
+    <rect x="140" y="338" width="196" height="30" rx="8"/>
+  </g>
+  <g fill="none" stroke="#0A3543" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M280 226v92h60"/>
+    <path d="M342 194h-14a20 20 0 0 0 0 40h52L326 352"/>
+    <path d="M380 234l34 124"/>
+  </g>
+  <g>
+    <circle cx="122" cy="360" r="62" fill="#fff"/><circle cx="122" cy="360" r="54" fill="#0A3543"/>
+    <circle cx="122" cy="360" r="29" fill="#fff"/><circle cx="122" cy="360" r="15" fill="#0A3543"/>
+    <circle cx="414" cy="360" r="62" fill="#fff"/><circle cx="414" cy="360" r="54" fill="#0A3543"/>
+    <circle cx="414" cy="360" r="29" fill="#fff"/><circle cx="414" cy="360" r="15" fill="#0A3543"/>
+  </g>
+  <path d="M97 22c-24 24-56 34-95 36v62c0 72 42 114 95 140 53-26 95-68 95-140V58c-39-2-71-12-95-36z" fill="#fff"/>
+  <path d="M97 34C75 56 45 66 12 68v52c0 65 38 102 85 126 47-24 85-61 85-126V68c-33-2-63-12-85-34z" fill="#0E7C86"/>
+  <path d="M97 58c-18 17-41 25-67 27v37c0 50 29 79 67 98 38-19 67-48 67-98V85c-26-2-49-10-67-27z" fill="#fff"/>
+  <path d="M97 72c-16 14-35 21-56 23v29c0 43 24 67 56 84 32-17 56-41 56-84V95c-21-2-40-9-56-23z" fill="#0E7C86"/>
+  <path d="M68 140l22 21 40-48" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="256" y="476" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="800" font-size="96" letter-spacing="10" fill="#0A3543">PANAW</text>
+</svg>

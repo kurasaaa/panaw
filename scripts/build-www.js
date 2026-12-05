@@ -129,7 +129,7 @@ const PAGE_LINK = /href="\/(driver|monitor)"/g;
 fs.renameSync(path.join(WWW, 'index.html'), path.join(WWW, 'classic.html'));
 fs.rmSync(path.join(WWW, 'track.html'));   // the tracking page lives on the server only
 {
-  let html = fs.readFileSync(path.join(WWW, 'app.html'), 'utf8');
+  let html = fs.readFileSync(path.join(WWW, 'app.html'), 'utf8').replace(/\r\n/g, '\n');   // git on Windows checks out CRLF
   html = mustReplace(html, GOOGLE_FONTS[0], '', 'app.html');
   if (!GOOGLE_CSS.test(html)) throw new Error('build-www: Google Fonts link not found in app.html');
   html = html.replace(GOOGLE_CSS, '<link rel="stylesheet" href="/fonts/fonts.css">');

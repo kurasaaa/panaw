@@ -32,9 +32,7 @@ body{font-family:var(--font-body); color:var(--ink); background:var(--sky);
 .topbar{background:var(--navy);
   color:var(--white); padding:16px 20px 20px; position:relative;}
 .topbar .brand-row{display:flex; align-items:center; gap:10px;}
-.topbar .brand-mark{width:34px; height:34px; border-radius:8px; background:var(--teal-bright);
-  display:flex; align-items:center; justify-content:center; font-family:var(--font-display);
-  font-weight:700; color:var(--navy-deep); font-size:15px;}
+.topbar .brand-mark{width:34px; height:34px; border-radius:8px; background:#fff url(img/panaw-mark.svg) center/86% no-repeat; font-size:0; color:transparent; flex:none;}
 .topbar .brand-name{font-family:var(--font-display); font-weight:700; font-size:19px;}
 .topbar .brand-tag{font-size:10.5px; opacity:.82; font-weight:500; margin-top:1px;}
 .topbar-inline{display:flex; align-items:center; gap:12px;}
