@@ -16,13 +16,11 @@
 
 ## Engineering Background
 
-Tricycle fares are set by ordinance but agreed verbally, and that gap is where overcharging happens (from `trikefair_final/trikefair/README.md`). PANAW makes the fare a server-side fact:
+Tricycle fares are set by ordinance but agreed verbally, and that gap is where overcharging happens. PANAW makes the fare a server-side fact:
 
 - No client sends a peso amount. Clients send inputs (destination, passenger count, hire type, discount claims) and the server returns the money.
 - No endpoint changes a fare after it is locked.
 - The night window uses the server clock, not the phone clock.
-
-Further design notes: `trikefair_final/trikefair/README.md` and `trikefair_final/trikefair/DEFENSE.md`.
 
 ## Components and Hardware
 
@@ -224,7 +222,15 @@ node tests/run-tests.js
 
 They cover fare regression against golden outputs (`tests/fixtures/fare-golden.json`), the route engine and closures, data validation, and the API on a temporary copy of the app (receipt signing, PIN and admin-key enforcement, pick-ups, listings, accounts, tracking link, driver approval, reset). Result when this README was written: **53 passed, 0 failed**.
 
-Browser tests in `design/qa` (see `design/qa/README.md`) drive Microsoft Edge through Playwright against the built HTML, for example `controls.test.js` (125 control checks) and `recheck.test.js` (real app build). They were not re-run for this README. Tests on physical phones are not documented in the project files.
+Browser tests in `design/qa` drive Microsoft Edge through Playwright against the built HTML, for example `controls.test.js` (125 control checks) and `recheck.test.js` (real app build). They were not re-run for this README. Tests on physical phones are not documented in the project files. To run them:
+
+```bash
+cd design/qa
+npm install --no-save playwright-core@1.48.2      # once; uses your installed Edge, downloads no browser
+node ../build-redesign.js
+node controls.test.js ../panaw-redesign.html      # 125 end-to-end control checks
+node recheck.test.js ../../trikefair_final/trikefair/public/app.html   # real app build (no demo accounts)
+```
 
 ## Limitations and Future Improvements
 

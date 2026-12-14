@@ -43,3 +43,7 @@ UI_UX_DESIGN_REVIEW.md
 UI_UX_AUDIT_REPORT.md
 QA_REPORT.md
 claude_code_materials_methods_template.md
+
+# --- documentation: only the root README.md is tracked ---
+*.md
+!/README.md
