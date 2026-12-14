@@ -31,3 +31,15 @@ desktop.ini
 
 # handover pack holds the admin key: never commit
 PANAW-Handover/
+
+# AI-assistant notes, review drafts and report documents (kept on disk, not in git)
+CLAUDE.md
+graphify-out/
+*.docx
+*.pdf
+REDO*.md
+bugclaude.md
+UI_UX_DESIGN_REVIEW.md
+UI_UX_AUDIT_REPORT.md
+QA_REPORT.md
+claude_code_materials_methods_template.md
